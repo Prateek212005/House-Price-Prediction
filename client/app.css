@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(120deg, #5a5a2b, #2b3a2e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 420px;
+    padding: 30px;
+    background: linear-gradient(180deg, #1c1f26, #111318);
+    border-radius: 18px;
+    color: #fff;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #9aa3ad;
+    margin-bottom: 25px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+label {
+    font-size: 12px;
+    color: #aab3bd;
+}
+
+input, select {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #2c3440;
+    background: #141820;
+    color: #fff;
+    outline: none;
+}
+
+.pill-group {
+    display: flex;
+    background: #141820;
+    border-radius: 12px;
+    padding: 4px;
+    margin-top: 8px;
+}
+
+.pill-group button {
+    flex: 1;
+    padding: 10px 0;
+    background: transparent;
+    border: none;
+    color: #9aa3ad;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.pill-group button.active {
+    background: #a4e635;
+    color: #000;
+    font-weight: bold;
+}
+
+.estimate-btn {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(90deg, #4f8df7, #a4e635);
+    color: #000;
+}
+
+.result-box {
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, #3a2f1c, #1e1a12);
+    border: 1px solid #8b6f2d;
+    text-align: center;
+}
+
+.result-title {
+    font-size: 12px;
+    color: #e0b94f;
+    letter-spacing: 1px;
+}
+
+.result-value {
+    margin-top: 8px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.footer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 11px;
+    color: #6f7782;
+}

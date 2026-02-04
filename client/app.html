@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Property Value Estimator</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="card">
+    <h1>Property Value Estimator</h1>
+    <p class="subtitle">Get accurate market valuations for luxury real estate</p>
+
+    <div class="field">
+        <label>AREA (SQUARE FEET)</label>
+        <input type="number" id="sqft" placeholder="e.g. 1500">
+    </div>
+
+    <div class="field">
+        <label>BHK (BEDROOMS)</label>
+        <div class="pill-group" id="bhk">
+            <button data-value="1">1</button>
+            <button data-value="2" class="active">2</button>
+            <button data-value="3">3</button>
+            <button data-value="4">4</button>
+            <button data-value="5">5+</button>
+        </div>
+    </div>
+
+    <div class="field">
+        <label>BATHROOMS</label>
+        <div class="pill-group" id="bath">
+            <button data-value="1">1</button>
+            <button data-value="2" class="active">2</button>
+            <button data-value="3">3</button>
+            <button data-value="4">4</button>
+            <button data-value="5">5+</button>
+        </div>
+    </div>
+
+    <div class="field">
+        <label>LOCATION</label>
+        <select id="location"></select>
+    </div>
+
+    <button class="estimate-btn" onclick="estimatePrice()">
+        Estimate Price
+    </button>
+
+    <div class="result-box">
+        <span class="result-title">ESTIMATED VALUE</span>
+        <div class="result-value" id="result">₹ -- Lakh</div>
+    </div>
+
+    <div class="footer">ADVANCED VALUATION MODEL v2.4</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
